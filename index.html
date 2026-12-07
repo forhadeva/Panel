@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Home - RS PANEL ZONE</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <meta name="description" content="BUY NOW YOUR PANEL — Instant Delivery Panel Store" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/rs-logo.png" />
+  <link rel="stylesheet" href="style.css?v=18" />
+</head>
+<body>
+  <div class="body-bg">
+    <!-- ================= HEADER ================= -->
+    <header class="hdr">
+      <div class="hdr-inner">
+        <a href="#top" class="hdr-brand-group">
+          <span class="hdr-brand-logo-wrap">
+            <img src="assets/rs-logo.png?v=2" alt="RS PANEL ZONE" class="hdr-brand-logo" />
+          </span>
+        </a>
+
+        <div class="hdr-right-actions" id="hdrActions">
+          <!-- Rendered dynamically by app.js (Wallet + Menu OR Login + Register) -->
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= SIDEBAR ================= -->
+    <div class="sb-overlay" id="sbOverlay"></div>
+    <aside class="sb" id="sidebar" aria-label="Account menu">
+      <div class="sb-top">
+        <button type="button" class="sb-close" id="sbClose" aria-label="Close">
+          <svg class="svg-icon" viewBox="0 0 24 24" fill="none">
+            <path d="m7 7 10 10M17 7 7 17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="sb-profile">
+          <div class="sb-avatar-wrap">
+            <div class="sb-avatar sb-avatar-initial" id="sbAvatarInitial">R</div>
+            <span class="sb-avatar-badge" aria-hidden="true">✓</span>
+          </div>
+          <div class="sb-user-info">
+            <div class="sb-name" id="sbUserName">RS PANEL ZONE</div>
+            <div class="sb-mail" id="sbUserEmail">Please login or register</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-body" id="sbBody">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+      <div class="sb-footer" id="sbFooter" style="display:none;">
+        <button type="button" class="sb-link danger" id="sidebarLogoutBtn">
+          <span class="sb-link-icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+          </span>
+          <span class="sb-link-text">LOGOUT</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- ================= MAIN STORE CONTENT ================= -->
+    <main class="vp-panel-wrap" id="top">
+      <div class="vp-container">
+        <!-- Notice Banner -->
+        <div class="vp-notice-wrap vp-reveal">
+          <div class="vp-notice">
+            <div class="vp-notice-left">
+              <span class="vp-notice-tag">Notice</span>
+              <div class="vp-notice-text">
+                <strong>24/7 Auto Delivery Active!</strong> bKash / Nagad / Rocket দিয়ে ওয়ালেট ডিপোজিট করে সাথে সাথে প্যানেল ও লাইসেন্স কী সংগ্রহ করুন।
+              </div>
+            </div>
+            <button type="button" class="vp-notice-close" data-dismiss="notice" aria-label="Dismiss notice">✕</button>
+          </div>
+        </div>
+
+        <!-- Promotional Slider -->
+        <section class="vp-slider-block vp-reveal">
+          <section class="carousel" dir="ltr" aria-label="Promotional slider" tabindex="0">
+            <div class="vp-slider-box">
+              <div class="carousel__viewport">
+                <ol class="carousel__track" style="transform:translateX(0);">
+                  <li class="carousel__slide">
+                    <div class="carousel__item">
+                      <img src="https://panelseller.com/uploads/media/253/01M69SZ11065YSQV2QMZZ2XM6Q.png"
+                           alt="RS Panel Zone Banner 1"
+                           class="slider-img"
+                           onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+                      <div class="promo-banner promo-banner-1" style="display:none;">
+                        <div class="promo-badge">24/7 INSTANT DELIVERY</div>
+                        <h2>RS PANEL ZONE OFFICIAL</h2>
+                        <p>Panthom, Drip Wire, Rezzx Mod, Aim Hack &amp; Root Panels — Best Price in BD</p>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="carousel__slide">
+                    <div class="carousel__item">
+                      <img src="https://panelseller.com/uploads/media/275/01M72QA5E4Z8H3Y3JGASGKJDDG.png"
+                           alt="RS Panel Zone Banner 2"
+                           class="slider-img"
+                           onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+                      <div class="promo-banner promo-banner-2" style="display:none;">
+                        <div class="promo-badge">INSTANT WALLET TOPUP</div>
+                        <h2>bKash • Nagad • Rocket</h2>
+                        <p>Add balance anytime and unlock instant key &amp; setup file downloads</p>
+                      </div>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+              <button type="button" class="carousel__prev" aria-label="Previous slide">
+                <svg class="carousel__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <button type="button" class="carousel__next" aria-label="Next slide">
+                <svg class="carousel__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+            <ol class="carousel__pagination">
+              <li class="carousel__pagination-item">
+                <button type="button" class="carousel__pagination-button carousel__pagination-button--active" aria-label="Slide 1"></button>
+              </li>
+              <li class="carousel__pagination-item">
+                <button type="button" class="carousel__pagination-button" aria-label="Slide 2"></button>
+              </li>
+            </ol>
+          </section>
+        </section>
+
+        <!-- Category Filter Pills -->
+        <div class="vp-cat-list vp-reveal" id="catWrap">
+          <button type="button" class="vp-cat-btn active" data-filter="all">
+            <span>All</span>
+          </button>
+          <button type="button" class="vp-cat-btn" data-filter="cat-non-root">
+            <span>NON ROOT</span>
+          </button>
+          <button type="button" class="vp-cat-btn" data-filter="cat-root">
+            <span>ROOT</span>
+          </button>
+          <button type="button" class="vp-cat-btn" data-filter="cat-ios">
+            <span>IPHONE</span>
+          </button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="vp-grid vp-reveal" id="masterProductGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <!-- Lower Tabs: Recent Orders & Top Buyers -->
+        <div class="vp-lower vp-reveal">
+          <div class="vp-tabs-bar" role="tablist" aria-label="Activity sections">
+            <button type="button" class="vp-tab-btn active" data-tab="recent-orders" role="tab" aria-selected="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+              </svg>
+              <span>RECENT ORDERS</span>
+            </button>
+            <button type="button" class="vp-tab-btn" data-tab="top-buyers" role="tab" aria-selected="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                <path d="M4 22h16" />
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+              </svg>
+              <span>TOP BUYERS</span>
+            </button>
+          </div>
+
+          <section class="vp-panel vp-tab-pane active" id="pane-recent-orders" role="tabpanel">
+            <div class="vp-panel-head">
+              <h2 class="vp-panel-title">Recent Orders</h2>
+              <span class="vp-live-badge">
+                <span class="vp-live-dot"></span>
+                LIVE
+              </span>
+            </div>
+            <div class="vp-feed-list" id="recentOrdersFeed">
+              <!-- Rendered dynamically by app.js -->
+            </div>
+          </section>
+
+          <section class="vp-panel vp-tab-pane" id="pane-top-buyers" role="tabpanel">
+            <div class="vp-panel-head">
+              <h2 class="vp-panel-title">Top Buyers (Total Spent)</h2>
+              <span class="vp-live-badge">
+                <span class="vp-live-dot"></span>
+                TOP RANK
+              </span>
+            </div>
+            <div class="vp-feed-list" id="topBuyersFeed">
+              <!-- Rendered dynamically by app.js -->
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="vp-container" style="padding-top:0;padding-bottom:0;">
+        <p>&copy; 2026 RS PANEL ZONE. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ================= BOTTOM DOCK ================= -->
+    <div class="dock-container">
+      <nav class="dock" id="bottomDock" aria-label="Bottom Navigation">
+        <div class="dock-item active" data-dock="home">
+          <a href="index.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+            <span>Home</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="deposit">
+          <a href="deposit.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="20" height="14" rx="2" />
+              <path d="M16 13h6" />
+              <path d="M6 6V4a2 2 0 0 1 2-2h10" />
+            </svg>
+            <span>Deposit</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="orders">
+          <a href="orders.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg>
+            <span>My Orders</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="account">
+          <a href="account.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <span>Account</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ================= SETUP & MAINTENANCE POPUP ================= -->
+  <div class="setup-popup-overlay" id="setupPopup" aria-hidden="true">
+    <div class="setup-popup" id="setupPopupBox" role="dialog" aria-modal="true" aria-labelledby="setupPopupTitle">
+      <button type="button" class="setup-popup-close" id="setupPopupClose" aria-label="Close">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M6 6l12 12" />
+          <path d="M18 6L6 18" />
+        </svg>
+      </button>
+      <h3 class="setup-popup-title" id="setupPopupTitle">FILE &amp; SETUP</h3>
+      <div id="setupPopupContent"></div>
+    </div>
+  </div>
+
+  <!-- ================= BUY / CHECKOUT MODAL ================= -->
+  <div class="setup-popup-overlay" id="buyModal" aria-hidden="true">
+    <div class="setup-popup modal-card-wide" role="dialog" aria-modal="true" aria-labelledby="buyModalTitle">
+      <button type="button" class="setup-popup-close" data-close-modal="buyModal" aria-label="Close">✕</button>
+      <h3 class="setup-popup-title" id="buyModalTitle">BUY PANEL</h3>
+      <div class="modal-form-stack">
+        <div class="modal-label">Select Duration / Package</div>
+        <div class="variant-grid" id="buyVariantGrid"></div>
+
+        <div class="modal-field">
+          <label for="buyNoteInput">Device / Player UID (Optional)</label>
+          <input type="text" id="buyNoteInput" placeholder="e.g. Android 14 or Player UID" />
+        </div>
+
+        <div class="coupon-row">
+          <input type="text" id="buyCouponInput" placeholder="Promo Code (e.g. VIP10)" />
+          <button type="button" class="vp-btn vp-btn-setup" id="applyCouponBtn" style="height:36px;padding:0 14px;">Apply</button>
+        </div>
+
+        <div class="checkout-summary">
+          <div class="cs-row"><span>Your Wallet:</span><strong id="buyWalletBal">0৳</strong></div>
+          <div class="cs-row"><span>Payable Amount:</span><strong id="buyPayableAmt" style="color:#2563eb;">0৳</strong></div>
+        </div>
+
+        <div class="insufficient-box" id="buyInsufficientBox" style="display:none;">
+          Insufficient wallet balance. Please deposit first.
+        </div>
+
+        <div class="modal-actions-row">
+          <button type="button" class="vp-btn vp-btn-setup" id="buyGoDepositBtn" style="display:none;height:38px;">+ Add Balance</button>
+          <button type="button" class="vp-btn vp-btn-buy" id="confirmBuyBtn" style="height:38px;flex:1;">Confirm Purchase</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="vp-toast-wrap" id="toastContainer"></div>
+
+  <script src="app.js?v=22"></script>
+</body>
+</html>

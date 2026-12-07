@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Panel Details - RS PANEL ZONE</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/rs-logo.png" />
+  <link rel="stylesheet" href="style.css?v=18" />
+</head>
+<body data-page="panel">
+  <div class="body-bg">
+    <!-- Header -->
+    <header class="hdr">
+      <div class="hdr-inner">
+        <a href="index.html" class="hdr-brand-group">
+          <span class="hdr-brand-logo-wrap">
+            <img src="assets/rs-logo.png?v=2" alt="RS PANEL ZONE" class="hdr-brand-logo" />
+          </span>
+        </a>
+        <div class="hdr-right-actions" id="hdrActions"></div>
+      </div>
+    </header>
+
+    <!-- Sidebar -->
+    <div class="sb-overlay" id="sbOverlay"></div>
+    <aside class="sb" id="sidebar" aria-label="Account menu">
+      <div class="sb-top">
+        <button type="button" class="sb-close" id="sbClose" aria-label="Close">
+          <svg class="svg-icon" viewBox="0 0 24 24" fill="none">
+            <path d="m7 7 10 10M17 7 7 17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="sb-profile">
+          <div class="sb-avatar-wrap">
+            <div class="sb-avatar sb-avatar-initial" id="sbAvatarInitial">R</div>
+            <span class="sb-avatar-badge" aria-hidden="true">✓</span>
+          </div>
+          <div class="sb-user-info">
+            <div class="sb-name" id="sbUserName">RS PANEL ZONE</div>
+            <div class="sb-mail" id="sbUserEmail">Please login or register</div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-body" id="sbBody"></div>
+      <div class="sb-footer" id="sbFooter" style="display:none;">
+        <button type="button" class="sb-link danger" id="sidebarLogoutBtn">
+          <span class="sb-link-icon">→</span>
+          <span class="sb-link-text">LOGOUT</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Panel Order Page -->
+    <main class="vp-panel-wrap">
+      <div class="vp-container">
+        <!-- Top Product Header -->
+        <div class="panel-top-card">
+          <div class="panel-top-thumb" id="panelTopThumb">ZX</div>
+          <div class="panel-top-info">
+            <h1 id="panelTopTitle">ZEXTRON NON ROOT</h1>
+            <p id="panelTopCategory">Panel / Auto Delivery</p>
+          </div>
+          <a href="index.html" class="vp-btn vp-btn-setup" style="margin-left:auto;height:32px;padding:0 12px;">← Back</a>
+        </div>
+
+        <!-- Two Column Order Layout -->
+        <div class="panel-order-layout">
+          <!-- Left: Step 1 Select Recharge -->
+          <section class="vp-box">
+            <div class="vp-box-title">
+              <div class="step-heading">
+                <span class="step-circle">1</span>
+                <span>Select Package</span>
+              </div>
+              <span class="vp-live-badge"><span class="vp-live-dot"></span>AUTO KEY</span>
+            </div>
+
+            <div class="recharge-grid" id="panelRechargeGrid">
+              <!-- Rendered dynamically by app.js -->
+            </div>
+
+            <div class="apk-video-pill-wrap">
+              <button type="button" class="apk-video-pill" id="panelSetupBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="23 7 16 12 23 17 23 7" />
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+                </svg>
+                <span>APK AND SET-UP VIDEO</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Right: Quantity, Promo, Step 2 Payment Methods -->
+          <section class="vp-box">
+            <div class="qty-bar">
+              <span>Quantity</span>
+              <div class="qty-stepper">
+                <button type="button" class="qty-btn" id="qtyMinusBtn" aria-label="Decrease">−</button>
+                <span class="qty-val" id="qtyValue">1</span>
+                <button type="button" class="qty-btn" id="qtyPlusBtn" aria-label="Increase">+</button>
+              </div>
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div class="promo-label">
+                <span>🎟️</span>
+                <span>HAVE A PROMO CODE?</span>
+              </div>
+              <div class="coupon-row">
+                <input type="text" id="panelPromoInput" placeholder="ENTER CODE (e.g. VIP10)" />
+                <button type="button" class="promo-apply-btn" id="panelPromoApplyBtn">APPLY</button>
+              </div>
+            </div>
+
+            <div class="step-heading" style="margin-bottom:12px;">
+              <span class="step-circle">2</span>
+              <span>Payment Methods</span>
+            </div>
+
+            <div class="pay-method-grid" id="panelPayMethods">
+              <button type="button" class="pay-method-card active" data-pay-type="wallet">
+                <div class="pay-method-top">
+                  <img src="assets/pay-wallet.svg" alt="Account Wallet" class="pay-method-img" />
+                </div>
+                <div class="pay-method-foot">WALLET PAY</div>
+              </button>
+              <button type="button" class="pay-method-card" data-pay-type="instant">
+                <div class="pay-method-top">
+                  <img src="assets/pay-instant.svg?v=2" alt="bKash Nagad Payment" class="pay-method-img" />
+                </div>
+                <div class="pay-method-foot">INSTANT PAY</div>
+              </button>
+            </div>
+
+            <div class="balance-need-note" id="panelBalanceNote">
+              <div>ⓘ আপনার অ্যাকাউন্ট ব্যালেন্স: <strong id="panelUserBal">৳0</strong></div>
+              <div>প্রোডাক্ট কিনতে আপনার প্রয়োজন: <strong id="panelNeedAmt">৳0</strong></div>
+            </div>
+
+            <button type="button" class="panel-cta-btn" id="panelPrimaryBtn">BUY NOW</button>
+          </section>
+        </div>
+
+        <!-- Tutorial Video Card -->
+        <div class="tutorial-box">
+          <div class="tutorial-left">
+            <span style="color:#ef4444;font-size:16px;">▶</span>
+            <span>Tutorial Video &amp; Setup Guide</span>
+          </div>
+          <button type="button" class="vp-btn vp-btn-setup" id="tutorialGuideBtn" style="height:32px;padding:0 14px;">Watch Guide</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Floating Support Pill -->
+    <div class="help-fab-pill">
+      <span class="help-fab-text">সাহায্য লাগবে?</span>
+      <button type="button" class="help-fab-circle" id="panelHelpBtn" aria-label="Help">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13" />
+          <polygon points="22 2 15 22 11 13 2 9 22 2" />
+        </svg>
+      </button>
+    </div>
+
+    <footer>
+      <div class="vp-container" style="padding-top:0;padding-bottom:0;">
+        <p>&copy; 2026 RS PANEL ZONE. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Bottom Dock -->
+    <div class="dock-container">
+      <nav class="dock" id="bottomDock" aria-label="Bottom Navigation">
+        <div class="dock-item active" data-dock="home">
+          <a href="index.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+            <span>Home</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="deposit">
+          <a href="deposit.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="20" height="14" rx="2" />
+              <path d="M16 13h6" />
+              <path d="M6 6V4a2 2 0 0 1 2-2h10" />
+            </svg>
+            <span>Deposit</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="orders">
+          <a href="orders.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg>
+            <span>My Orders</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="account">
+          <a href="account.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <span>Account</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Setup Popup -->
+  <div class="setup-popup-overlay" id="setupPopup" aria-hidden="true">
+    <div class="setup-popup" id="setupPopupBox" role="dialog" aria-modal="true" aria-labelledby="setupPopupTitle">
+      <button type="button" class="setup-popup-close" id="setupPopupClose" aria-label="Close">✕</button>
+      <h3 class="setup-popup-title" id="setupPopupTitle">FILE &amp; SETUP</h3>
+      <div id="setupPopupContent"></div>
+    </div>
+  </div>
+
+  <div class="vp-toast-wrap" id="toastContainer"></div>
+  <script src="app.js?v=22"></script>
+</body>
+</html>

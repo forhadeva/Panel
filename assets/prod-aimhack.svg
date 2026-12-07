@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09090b"/><stop offset="0.55" stop-color="#7f1d1d"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bg)"/>
+  <circle cx="160" cy="145" r="115" fill="#ef4444" fill-opacity="0.18"/>
+  <!-- Crosshair icon -->
+  <circle cx="160" cy="64" r="24" fill="none" stroke="#fde047" stroke-width="3"/>
+  <line x1="160" y1="30" x2="160" y2="98" stroke="#fde047" stroke-width="2.5"/>
+  <line x1="126" y1="64" x2="194" y2="64" stroke="#fde047" stroke-width="2.5"/>
+  <!-- Main text -->
+  <text x="160" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="44" font-weight="900" font-style="italic" fill="#ffffff">AIM <tspan fill="#fb7185">HACK</tspan></text>
+  <rect x="64" y="158" width="192" height="28" rx="8" fill="#09090b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="160" y="176" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#fde047">ANDROID PANEL • iOS</text>
+  <!-- Highlight strip -->
+  <rect x="34" y="204" width="252" height="44" rx="12" fill="#991b1b" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="160" y="224" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="900" fill="#ffffff">100% ANTI BAN</text>
+  <text x="160" y="240" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#fef08a">MAIN &amp; GUEST ID SUPPORTED</text>
+  <rect x="52" y="264" width="216" height="30" rx="15" fill="#ffffff"/>
+  <text x="160" y="283" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="900" fill="#b91c1c">১০০% সেফ ও ফাস্ট</text>
+</svg>

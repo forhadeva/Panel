@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Account Login - RS PANEL ZONE</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <meta name="theme-color" content="#7c3aed" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/rs-logo.png" />
+  <link rel="stylesheet" href="style.css?v=18" />
+</head>
+<body data-page="account" class="auth-gaming-body">
+  <div class="auth-page-bg">
+    <header class="hdr hdr-dark-glass">
+      <div class="hdr-inner">
+        <a href="index.html" class="hdr-brand-group">
+          <span class="hdr-brand-logo-wrap">
+            <img src="assets/rs-logo.png?v=2" alt="RS PANEL ZONE" class="hdr-brand-logo" />
+          </span>
+        </a>
+        <div class="hdr-right-actions" id="hdrActions"></div>
+      </div>
+    </header>
+
+    <div class="sb-overlay" id="sbOverlay"></div>
+    <aside class="sb" id="sidebar" aria-label="Account menu">
+      <div class="sb-top">
+        <button type="button" class="sb-close" id="sbClose" aria-label="Close">
+          <svg class="svg-icon" viewBox="0 0 24 24" fill="none">
+            <path d="m7 7 10 10M17 7 7 17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="sb-profile">
+          <div class="sb-avatar-wrap">
+            <div class="sb-avatar sb-avatar-initial" id="sbAvatarInitial">R</div>
+            <span class="sb-avatar-badge" aria-hidden="true">✓</span>
+          </div>
+          <div class="sb-user-info">
+            <div class="sb-name" id="sbUserName">RS PANEL ZONE</div>
+            <div class="sb-mail" id="sbUserEmail">Please login or register</div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-body" id="sbBody"></div>
+      <div class="sb-footer" id="sbFooter" style="display:none;">
+        <button type="button" class="sb-link danger" id="sidebarLogoutBtn">
+          <span class="sb-link-icon">→</span>
+          <span class="sb-link-text">LOGOUT</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Gaming Hero Login / Account Arena -->
+    <main class="auth-arena">
+      <div class="auth-backdrop-img" aria-hidden="true"></div>
+      <div class="auth-backdrop-overlay" aria-hidden="true"></div>
+      <img src="assets/ff-logo.png" alt="Free Fire" class="auth-ff-logo" />
+
+      <div class="auth-container">
+        <!-- Left Showcase -->
+        <div class="auth-showcase">
+          <div class="auth-prem-pill">
+            <span>👑</span>
+            <span>PREMIUM</span>
+          </div>
+          <h1 class="auth-hero-title">
+            RS Panel <span>Zone Shop</span>
+          </h1>
+          <p class="auth-hero-sub">
+            Buy and Access Premium Free Fire Panels Easily.
+          </p>
+
+          <div class="auth-features-row">
+            <div class="auth-feat-item">
+              <div class="auth-feat-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" />
+                </svg>
+              </div>
+              <span>Instant<br />Access</span>
+            </div>
+            <div class="auth-feat-item">
+              <div class="auth-feat-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+              </div>
+              <span>Safe &amp;<br />Secure</span>
+            </div>
+            <div class="auth-feat-item">
+              <div class="auth-feat-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1">
+                  <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+                </svg>
+              </div>
+              <span>24/7<br />Support</span>
+            </div>
+            <div class="auth-feat-item">
+              <div class="auth-feat-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1">
+                  <polygon points="6 3 18 3 22 9 12 22 2 9 6 3" />
+                  <line x1="2" y1="9" x2="22" y2="9" />
+                </svg>
+              </div>
+              <span>Best<br />Price</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Neon Purple Glass Card -->
+        <div class="auth-card-col">
+          <!-- Logged Out View -->
+          <section class="auth-neon-card" id="accountGuestView">
+            <div class="auth-card-logo">
+              <img src="assets/rs-logo.png?v=2" alt="RS Panel Zone" class="auth-card-rs-logo" />
+              <h2 class="auth-card-heading" id="authCardHeading">Account Login</h2>
+              <p class="auth-card-sub" id="authCardSub">Login to access your panel, manage orders and more.</p>
+            </div>
+
+            <form class="auth-neon-form" id="accountAuthForm">
+              <div class="neon-input-wrap" id="authNameField" style="display:none;">
+                <span class="neon-input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                  </svg>
+                </span>
+                <input type="text" id="accNameInput" placeholder="Full Name" />
+              </div>
+
+              <div class="neon-input-wrap">
+                <span class="neon-input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-10 6L2 7" />
+                  </svg>
+                </span>
+                <input type="email" id="accEmailInput" placeholder="Email or Username" required />
+              </div>
+
+              <div class="neon-input-wrap">
+                <span class="neon-input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                </span>
+                <input type="password" id="accPassInput" placeholder="Password" required />
+                <button type="button" class="neon-eye-btn" id="togglePassEye" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="auth-meta-row">
+                <label class="remember-check">
+                  <input type="checkbox" id="rememberMeCheck" checked />
+                  <span>Remember Me</span>
+                </label>
+                <button type="button" class="forgot-link-btn" id="forgotPassBtn">Forgot Password?</button>
+              </div>
+
+              <button type="submit" class="auth-neon-btn" id="accAuthSubmitBtn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+                  <polyline points="10 17 15 12 10 7" />
+                  <line x1="15" y1="12" x2="3" y2="12" />
+                </svg>
+                <span id="accAuthSubmitText">Login</span>
+              </button>
+            </form>
+
+            <div class="auth-switch-foot">
+              <span id="authSwitchPrompt">Don't have an account?</span>
+              <button type="button" class="auth-switch-link" id="authSwitchBtn">Create Account</button>
+            </div>
+          </section>
+
+          <!-- Logged In Profile Dashboard -->
+          <section class="auth-neon-card profile-hub-card" id="accountProfileView" style="display:none;">
+            <div class="auth-profile-top">
+              <div class="auth-prof-avatar" id="accHeroAvatar">R</div>
+              <div style="min-width:0;flex:1;">
+                <div class="prof-name-row">
+                  <h2 id="accHeroName">User Name</h2>
+                  <span class="prof-verified-pill">✓ VERIFIED</span>
+                </div>
+                <p id="accHeroEmail" class="prof-email-sub">user@example.com</p>
+                <p id="accHeroPhone" class="prof-phone-sub"></p>
+              </div>
+            </div>
+
+            <div class="auth-prof-stats">
+              <div class="auth-prof-stat">
+                <span>Wallet</span>
+                <strong id="accWalletStat">0৳</strong>
+              </div>
+              <div class="auth-prof-stat">
+                <span>Orders</span>
+                <strong id="accOrdersStat">0</strong>
+              </div>
+              <div class="auth-prof-stat">
+                <span>Deposits</span>
+                <strong id="accDepositsStat">0</strong>
+              </div>
+            </div>
+
+            <!-- Quick 2x2 Action Grid -->
+            <div class="prof-action-grid">
+              <a href="deposit.html" class="prof-action-tile tile-fund">
+                <span class="tile-ico">💳</span>
+                <strong>Add Fund</strong>
+                <small>bKash / Nagad</small>
+              </a>
+              <a href="orders.html" class="prof-action-tile">
+                <span class="tile-ico">🔑</span>
+                <strong>My Orders</strong>
+                <small>Keys &amp; History</small>
+              </a>
+              <button type="button" class="prof-action-tile" id="accSettingsToggle">
+                <span class="tile-ico">⚙️</span>
+                <strong>Settings</strong>
+                <small>Edit Profile</small>
+              </button>
+              <button type="button" class="prof-action-tile" id="accSupportToggle">
+                <span class="tile-ico">🎧</span>
+                <strong>Support</strong>
+                <small>24/7 Help</small>
+              </button>
+            </div>
+
+            <!-- Profile Settings Drawer -->
+            <form class="prof-drawer" id="accSettingsPanel" style="display:none;">
+              <div class="prof-drawer-head">
+                <strong>Account Settings</strong>
+                <span class="prof-drawer-tag">EDIT PROFILE</span>
+              </div>
+              <div class="neon-input-wrap">
+                <span class="neon-input-icon" aria-hidden="true">👤</span>
+                <input type="text" id="setDisplayName" placeholder="Full Name" required />
+              </div>
+              <div class="neon-input-wrap">
+                <span class="neon-input-icon" aria-hidden="true">📱</span>
+                <input type="tel" id="setPhone" placeholder="WhatsApp / Phone Number" />
+              </div>
+              <div class="neon-input-wrap">
+                <span class="neon-input-icon" aria-hidden="true">🔒</span>
+                <input type="password" id="setNewPass" placeholder="New Password (Optional)" />
+              </div>
+              <button type="submit" class="auth-neon-btn" style="height:40px;font-size:13px;">Save Changes</button>
+            </form>
+
+            <!-- Support & WhatsApp Box -->
+            <div class="prof-support-box" id="accSupportPanel">
+              <div class="prof-drawer-head">
+                <strong>Customer Support</strong>
+                <span class="prof-drawer-tag online">ONLINE</span>
+              </div>
+              <div class="prof-support-btns">
+                <a href="https://wa.me/8801973885957" target="_blank" rel="noopener noreferrer" class="sup-btn-wa">
+                  <span>💬 WhatsApp Support</span>
+                  <span>↗</span>
+                </a>
+                <a href="https://t.me/panel_seller_com" target="_blank" rel="noopener noreferrer" class="sup-btn-tg">
+                  <span>✈️ Telegram Support</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+
+            <button type="button" class="auth-danger-btn" id="accLogoutBtn" style="width:100%;margin-top:12px;">Logout</button>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Dock -->
+    <div class="dock-container">
+      <nav class="dock dock-dark-glass" id="bottomDock" aria-label="Bottom Navigation">
+        <div class="dock-item" data-dock="home">
+          <a href="index.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+            <span>Home</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="deposit">
+          <a href="deposit.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="20" height="14" rx="2" />
+              <path d="M16 13h6" />
+              <path d="M6 6V4a2 2 0 0 1 2-2h10" />
+            </svg>
+            <span>Deposit</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="orders">
+          <a href="orders.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg>
+            <span>My Orders</span>
+          </a>
+        </div>
+        <div class="dock-item active" data-dock="account">
+          <a href="account.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <span>Account</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <div class="vp-toast-wrap" id="toastContainer"></div>
+  <script src="app.js?v=22"></script>
+</body>
+</html>

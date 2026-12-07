@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Deposit - RS PANEL ZONE</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/rs-logo.png" />
+  <link rel="stylesheet" href="style.css?v=18" />
+</head>
+<body data-page="deposit">
+  <div class="body-bg">
+    <header class="hdr">
+      <div class="hdr-inner">
+        <a href="index.html" class="hdr-brand-group">
+          <span class="hdr-brand-logo-wrap">
+            <img src="assets/rs-logo.png?v=2" alt="RS PANEL ZONE" class="hdr-brand-logo" />
+          </span>
+        </a>
+        <div class="hdr-right-actions" id="hdrActions"></div>
+      </div>
+    </header>
+
+    <div class="sb-overlay" id="sbOverlay"></div>
+    <aside class="sb" id="sidebar" aria-label="Account menu">
+      <div class="sb-top">
+        <button type="button" class="sb-close" id="sbClose" aria-label="Close">
+          <svg class="svg-icon" viewBox="0 0 24 24" fill="none">
+            <path d="m7 7 10 10M17 7 7 17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="sb-profile">
+          <div class="sb-avatar-wrap">
+            <div class="sb-avatar sb-avatar-initial" id="sbAvatarInitial">R</div>
+            <span class="sb-avatar-badge" aria-hidden="true">✓</span>
+          </div>
+          <div class="sb-user-info">
+            <div class="sb-name" id="sbUserName">RS PANEL ZONE</div>
+            <div class="sb-mail" id="sbUserEmail">Please login or register</div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-body" id="sbBody"></div>
+      <div class="sb-footer" id="sbFooter" style="display:none;">
+        <button type="button" class="sb-link danger" id="sidebarLogoutBtn">
+          <span class="sb-link-icon">→</span>
+          <span class="sb-link-text">LOGOUT</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="vp-panel-wrap">
+      <div class="vp-container">
+        <div class="vp-page-head">
+          <div>
+            <h1>Add Wallet Balance</h1>
+            <p>bKash বা Nagad দিয়ে আপনার ওয়ালেটে ইনস্ট্যান্ট টাকা যোগ করুন</p>
+          </div>
+          <div class="hdr-wallet-pill" style="cursor:default;">
+            Current Balance: <span id="pageWalletBalance" style="color:#2563eb;">0৳</span>
+          </div>
+        </div>
+
+        <div class="deposit-steps-strip">
+          <div class="d-step-pill"><span class="step-circle">1</span><span><strong>Method</strong> সিলেক্ট করুন</span></div>
+          <div class="d-step-pill"><span class="step-circle">2</span><span>নম্বরে <strong>Send Money</strong> করুন</span></div>
+          <div class="d-step-pill"><span class="step-circle">3</span><span><strong>TrxID</strong> দিয়ে Verify করুন</span></div>
+        </div>
+
+        <div class="vp-page-grid two-col">
+          <section class="vp-box">
+            <h2 class="vp-box-title">
+              <span class="step-heading"><span class="step-circle">1</span><span>Deposit Request</span></span>
+              <span class="vp-live-badge"><span class="vp-live-dot"></span>AUTO VERIFY</span>
+            </h2>
+            <form class="modal-form-stack" id="depositPageForm">
+              <div class="modal-label">Select Payment Method</div>
+              <div class="mfs-grid" id="depositMethodGrid">
+                <button type="button" class="mfs-card active" data-method="bKash" data-num="01973885957">
+                  <span class="mfs-logo mfs-logo-img-box bkash">
+                    <img src="assets/bkash-logo.svg" alt="bKash" class="mfs-logo-img" />
+                  </span>
+                  <span class="mfs-meta"><strong>bKash</strong><span>Personal • Send Money</span></span>
+                </button>
+                <button type="button" class="mfs-card" data-method="Nagad" data-num="01973885957">
+                  <span class="mfs-logo mfs-logo-img-box nagad">
+                    <img src="assets/nagad-logo.svg" alt="Nagad" class="mfs-logo-img" />
+                  </span>
+                  <span class="mfs-meta"><strong>Nagad</strong><span>Personal • Send Money</span></span>
+                </button>
+              </div>
+
+              <div class="pay-box-info">
+                <div class="pay-box-top">
+                  <span id="payMethodText">bKash Personal (Send Money)</span>
+                  <button type="button" class="copy-pill-btn" id="copyPayNumBtn">Copy Number</button>
+                </div>
+                <div class="pay-box-num" id="payTargetNum">01973885957</div>
+                <div style="font-size:11.5px;color:#475569;margin-top:5px;">
+                  উপরের নম্বরে Send Money করার পর নিচে টাকার পরিমাণ, আপনার নম্বর এবং Transaction ID (TrxID) দিন।
+                </div>
+              </div>
+
+              <div>
+                <div class="modal-label" style="margin-bottom:6px;">Quick Amount</div>
+                <div class="amt-quick-grid">
+                  <button type="button" class="amt-quick-btn" data-amt="50">50৳</button>
+                  <button type="button" class="amt-quick-btn active" data-amt="100">100৳</button>
+                  <button type="button" class="amt-quick-btn" data-amt="300">300৳</button>
+                  <button type="button" class="amt-quick-btn" data-amt="500">500৳</button>
+                  <button type="button" class="amt-quick-btn" data-amt="1000">1000৳</button>
+                </div>
+              </div>
+
+              <div class="modal-field">
+                <label for="depositAmtInput">Amount (BDT ৳)</label>
+                <input type="number" id="depositAmtInput" min="10" value="100" required />
+              </div>
+
+              <div class="modal-row-2">
+                <div class="modal-field">
+                  <label for="depositPhoneInput">Sender Number</label>
+                  <input type="tel" id="depositPhoneInput" placeholder="01XXXXXXXXX" required />
+                </div>
+                <div class="modal-field">
+                  <label for="depositTrxInput">Transaction ID</label>
+                  <input type="text" id="depositTrxInput" placeholder="e.g. BGH89KL2" required />
+                </div>
+              </div>
+
+              <button type="submit" class="panel-cta-btn">
+                Verify &amp; Add Money
+              </button>
+            </form>
+          </section>
+
+          <section class="vp-box">
+            <h2 class="vp-box-title">
+              <span class="step-heading"><span class="step-circle">2</span><span>Deposit History</span></span>
+              <span id="depositCountBadge" class="vp-live-badge">0 TOTAL</span>
+            </h2>
+            <div class="vp-feed-list" id="depositHistoryList"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="vp-container" style="padding-top:0;padding-bottom:0;">
+        <p>&copy; 2026 RS PANEL ZONE. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <div class="dock-container">
+      <nav class="dock" id="bottomDock" aria-label="Bottom Navigation">
+        <div class="dock-item" data-dock="home">
+          <a href="index.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+            <span>Home</span>
+          </a>
+        </div>
+        <div class="dock-item active" data-dock="deposit">
+          <a href="deposit.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="20" height="14" rx="2" />
+              <path d="M16 13h6" />
+              <path d="M6 6V4a2 2 0 0 1 2-2h10" />
+            </svg>
+            <span>Deposit</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="orders">
+          <a href="orders.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg>
+            <span>My Orders</span>
+          </a>
+        </div>
+        <div class="dock-item" data-dock="account">
+          <a href="account.html">
+            <svg class="dock-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <span>Account</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <div class="vp-toast-wrap" id="toastContainer"></div>
+  <script src="app.js?v=22"></script>
+</body>
+</html>
