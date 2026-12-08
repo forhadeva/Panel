@@ -418,10 +418,7 @@
     }
   }
 
-  const API_ACTIVE =
-    typeof window !== "undefined" &&
-    window.location &&
-    /^https?:$/i.test(window.location.protocol);
+  let API_ACTIVE = false;
 
   async function apiRequest(path, method = "GET", body = null) {
     const opts = {
@@ -459,13 +456,26 @@
   }
 
   async function syncStateFromServer() {
-    if (!API_ACTIVE) return;
+    const isHttp =
+      typeof window !== "undefined" &&
+      window.location &&
+      /^https?:$/i.test(window.location.protocol);
+    if (!isHttp) {
+      API_ACTIVE = false;
+      return;
+    }
     try {
+      const health = await apiRequest("/api/health");
+      if (!health || !health.ok) {
+        API_ACTIVE = false;
+        return;
+      }
+      API_ACTIVE = true;
       const email = state.user?.email ? encodeURIComponent(state.user.email) : "";
       const data = await apiRequest(`/api/state?email=${email}`);
       applyServerPayload(data, Boolean(state.user?.email));
     } catch {
-      // Offline / non-backend fallback keeps local state usable
+      API_ACTIVE = false;
     }
   }
 
@@ -1792,7 +1802,7 @@
     const lockBtn = document.getElementById("adminLockBtn");
     if (!gate || !workspace) return;
 
-    const ADMIN_PIN = "1234";
+    const ADMIN_PIN = "575757";
     const SESSION_KEY = "rs_admin_unlocked";
     const SESSION_PIN_KEY = "rs_admin_pin";
     let editingProductId = null;
@@ -2301,7 +2311,7 @@
         setUnlocked(true, pin);
         showToast("Admin unlocked!");
       } else {
-        showToast("Wrong PIN! Default PIN is 1234.");
+        showToast("Wrong Admin Password!");
       }
     });
 

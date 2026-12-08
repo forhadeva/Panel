@@ -98,7 +98,7 @@ def init_db():
             "INSERT OR IGNORE INTO settings (key, value) VALUES ('key_mode', 'fallback')"
         )
         conn.execute(
-            "INSERT OR IGNORE INTO settings (key, value) VALUES ('admin_pin', '1234')"
+            "INSERT OR IGNORE INTO settings (key, value) VALUES ('admin_pin', '575757')"
         )
         conn.commit()
 
@@ -130,7 +130,7 @@ def get_setting(conn, key: str, default: str = "") -> str:
 
 
 def check_pin(conn, pin: str) -> bool:
-    expected = get_setting(conn, "admin_pin", "1234")
+    expected = get_setting(conn, "admin_pin", "575757")
     return hmac.compare_digest(str(pin or "").strip(), expected)
 
 
@@ -538,7 +538,7 @@ class PanelStoreHandler(SimpleHTTPRequestHandler):
     def handle_admin_unlock(self, data):
         with DB_LOCK, get_conn() as conn:
             if not check_pin(conn, data.get("pin")):
-                return self.send_json(401, {"error": "Wrong Admin PIN! Default is 1234."})
+                return self.send_json(401, {"error": "Wrong Admin Password!"})
             return self.send_json(200, self._admin_snapshot(conn))
 
     def handle_admin_mode(self, data):
